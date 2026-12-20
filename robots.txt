@@ -1,0 +1,11 @@
+# For a dedicated Drachensinn web origin. Serve at /robots.txt on each host.
+# This repository file does not set policy for github.com or GitHub downloads.
+# Claude-Agent is a hosted browser identifier. Handle it separately at the server.
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /

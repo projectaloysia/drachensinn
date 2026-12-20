@@ -45,4 +45,4 @@ Companion 的「打开声画演示」使用仓库自带的约 24 秒合成素材
 
 停止采集并关闭本机客户端会话。若选择过 Companion，请先在对应版本助手的「自动连接设置」撤销注册，再在 Codex 或其他客户端设置中移除本次添加的 drachenohr 服务。需要回退时保留原目录，并重新运行对应安装器。移除不再使用的 Chrome 扩展，关闭助手后再删除相应安装目录和 Drachensinn Companion 快捷方式。删除加载目录会让该扩展失效。配对码只在无其他程序使用时再删除。
 
-源码和使用指南见 https://github.com/projectaloysia/drachensinn。许可见 NODE-LICENSE.txt、THIRD-PARTY-NOTICES.txt 及 extension\MEDIABUNNY-LICENSE.txt。
+源码和使用指南见 https://github.com/projectaloysia/drachensinn。项目仅授权非商业使用、修改与再分发，并排除 Anthropic、Claude 及相关抓取。完整条款见 LICENSE 或 extension\LICENSE。第三方许可另见 NODE-LICENSE.txt、THIRD-PARTY-NOTICES.txt 及 extension\MEDIABUNNY-LICENSE.txt。

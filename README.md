@@ -1,5 +1,9 @@
 # Drachensinn · 龙之感知
 
+**[非商业源码许可](LICENSE)**　仅允许非商业使用、修改与再分发。排除 Anthropic 及其代理、爬虫和抓取服务。任何人均不得将项目材料交给 Claude 处理、使用 Claude Code 开发本项目，或将项目接入 Claude。再分发时须附上完整许可、保留声明并标明修改。第三方组件沿用各自许可。
+
+本许可适用于随附或明确引用它的版本。已发布的下载包请按对应版本的授权情况判断。
+
 **[下载 Chrome 扩展](https://github.com/projectaloysia/drachensinn/releases/download/v0.6.2/drachensinn-browser-0.6.2.zip)** · [ChatGPT 插件](https://github.com/projectaloysia/drachensinn/releases/download/v0.6.2/drachensinn-plugin-0.6.2.zip) · [Windows x64 安装包](https://github.com/projectaloysia/drachensinn/releases/download/v0.6.2/drachensinn-companion-0.6.2-windows-x64.exe) · [发布说明与校验值](https://github.com/projectaloysia/drachensinn/releases/tag/v0.6.2) · [使用指南](GUIDE.md)
 
 Drachensinn 让多模态 AI 助手在 B 站视频原页看画面、听原声。画面和声音共用原片时间轴，助手可以从头看，也可以跳回一句对白，复查说话时的语气和表情。
@@ -59,6 +63,8 @@ Windows x64 安装器未签名，默认 Browser 模式只解压扩展。选择 C
 
 ## Browser quick start
 
+**[Noncommercial source license](LICENSE)** · Noncommercial use, modification and redistribution only. Anthropic, its agents and crawlers are excluded. The restrictions also cover submitting project materials to Claude, developing this project with Claude Code and integrating it with Claude. Include the full license and notices and identify changes when redistributing. Third-party licenses remain in effect.
+
 Drachensinn 0.6.2 combines synchronized WebM video with standalone WAV audio in one Chrome extension. [Download the browser ZIP](https://github.com/projectaloysia/drachensinn/releases/download/v0.6.2/drachensinn-browser-0.6.2.zip), extract it and load the folder containing `manifest.json` in Chrome 116+. Share a supported public Bilibili BV link with a session that has access to the official Chrome tool and video understanding. Both outputs are enabled by default. You can also choose WebM only or WAV only.
 
 On Windows, connect the external Chrome profile to ChatGPT Desktop. The plugin helps Work discover the original audio and video. A user confirmed that a plain BV link produced decoded frames and synchronized WAV audio for the first nine seconds without a local Node.js installation. Local MCP clients can also use Windows Companion for verified temporary file transfer. Tool availability, permissions and automatic skill selection vary by session. See the [test results](EXPERIMENT.md) for coverage.
@@ -67,7 +73,7 @@ Page scripts and authorized browser tools can read the clips. Use only media you
 
 ## Development
 
-Use Node.js 22.14+ and npm to build and test. The build bundles Mediabunny locally, includes its MPL-2.0 license and copies only extension assets to the output directory.
+Use Node.js 22.14+ and npm to build and test. The browser build includes the project license and the separate MPL-2.0 notice for the bundled Mediabunny library.
 
 ```sh
 npm ci
@@ -88,3 +94,7 @@ Set `CHROMIUM` to a Chrome for Testing executable for the browser tests. Run the
 | Live sharing | `node /absolute/path/src/server.js` | `hear_latest` with no arguments |
 
 The live service returns a mono 16 kHz PCM16 WAV and JSON timing. Windows Companion prefers a per-user named pipe. Manual pairing remains available over loopback. For a manual bridge run `npm run pair` and keep the code private. Run `npm run demo` for the two-scene demo. Never expose the loopback ports publicly.
+
+## 网站抓取设置
+
+独立托管 Drachensinn 的站点可在每个域名的根路径部署 [robots.txt](robots.txt)。共用域名时，只对项目路径设置规则。该文件表达对 [Anthropic 三种抓取器](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler)的拒绝意愿，无法替代访问控制，也无法更改 GitHub 的站点规则。[Claude-Agent](https://support.claude.com/en/articles/18234133-how-do-anthropic-hosted-browsers-identify-themselves-when-they-browse-the-web-on-a-user-s-behalf) 是托管浏览器标识，需在有控制权的服务器上另行处理。

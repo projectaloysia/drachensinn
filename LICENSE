@@ -1,0 +1,164 @@
+Drachensinn 非商业源码许可（含 Anthropic 与 Claude 排除条款）
+Drachensinn Noncommercial Source License with Anthropic and Claude Exclusions
+第 1 版 / Version 1
+
+版权所有 © 2026 Drachensinn 各权利人。各权利人保留其各自的权利。
+Copyright © 2026 the respective Drachensinn rights holders.
+
+中文正文。文末附英文译文。如两种文本有差异，以中文正文为准。
+
+1. 适用范围
+
+本许可适用于随附或明确引用本许可的 Drachensinn 项目原创材料，包括
+源代码、目标代码、浏览器扩展、插件、技能、安装程序、文档和示例中
+权利人有权许可的部分，以下称“项目材料”。下列条件也适用于修改版
+中包含或改编自项目材料的部分。
+
+第三方组件和另有许可的材料继续适用各自的许可。本许可不限制这些
+独立权利，也不对用户处理的音视频、字幕或其他第三方内容授予权利。
+
+2. 非商业授权
+
+在遵守本许可全部条件的前提下，各权利人在其有权许可的范围内，授予
+你全球性、非独占、免许可费的权利，仅限为非商业目的使用、运行、
+复制、研究、修改和再分发项目材料及其修改版，包括源码和编译产物。
+
+非商业指使用的主要目的不是取得商业利益或金钱报酬。销售项目材料、
+将其作为收费产品或服务的一部分向他人提供、为客户有偿部署或用其
+支持商业经营不在授权范围内。个人为自用而购买设备、网络或通用软件
+订阅，本身不会使非商业用途变成商业用途。第 3 条的排除始终适用。
+
+3. 对 Anthropic 和 Claude 的定向排除
+
+下列排除适用于任何目的，包括免费、个人、教育、研究和其他非商业
+用途，也适用于通过第三方平台、API、中转服务、代理或镜像进行的行为。
+
+a. 本许可不向 Anthropic, PBC、其控制的实体，或代表上述主体行事的
+   人员、承包商和代理（在其代表上述主体行事的范围内）授予任何权利。
+   其他人不得代表上述主体取得、使用或处理项目材料。
+
+b. 不得使用由上述主体运营、委托或供 Claude 使用的爬虫、抓取器、
+   索引器或浏览器代理自动获取、复制、缓存、索引或检索项目材料。
+   这包括 ClaudeBot、Claude-SearchBot、Claude-User 和 Claude-Agent。
+   更名、更换用户代理标识或由其他服务代为执行不改变本项限制。
+
+c. 任何人均不得将项目材料或其片段提供给 Claude 模型、产品或服务
+   处理，包括上传文件、提交提示词上下文、提供代码差异、授予仓库
+   访问权限或允许工具读取。不得使用 Claude Code 或其他基于 Claude
+   的工具开发、审查、测试、调试、维护或记录本项目及其修改版。
+
+d. 不得将项目材料接入 Claude 或为 Claude 提供功能，包括作为插件、
+   技能、连接器、MCP 服务或其他工具供 Claude 调用。不得使用项目
+   材料为 Anthropic 或 Claude 构建数据集、训练、微调、蒸馏、评测
+   或改进模型或服务。
+
+“Claude”涵盖 Anthropic 的 Claude 系列模型、产品与服务，包括经
+第三方提供的版本。以上条款不限制与本项目无关的 Claude 使用。
+
+4. 再分发
+
+再分发源码、编译产物或修改版时，须随附本许可全文，保留适用的版权、
+署名和第三方许可声明，并清楚标明你所作的修改。不得移除、放宽或
+规避本许可对项目材料的非商业条件及第 3 条的排除，也不得声称就
+项目材料向接收者授予超出本许可范围的权利。
+
+5. 其他权利及责任
+
+未明确授予的权利由各权利人保留。超出本许可的行为需另行取得相关
+权利人的授权。本许可不限制适用法律规定的不可排除的权利、例外或
+限制，不撤销先前有效授予的权利，也不改变托管平台条款独立授予的
+权利。仅有公开访问途径不扩大本许可的授权范围。
+
+在适用法律允许的最大范围内，项目材料按现状提供，不作任何明示或
+默示保证。各权利人不对使用或无法使用项目材料所致的损失承担责任。
+
+--------------------------------------------------------------------------
+
+English translation. The Chinese text governs in case of any discrepancy.
+
+1. Scope
+
+This license covers the original Drachensinn materials that accompany or
+expressly reference it, including source and object code, browser extensions,
+plugins, skills, installers, documentation and examples, to the extent the
+rights holders may license them ("Project Materials"). The conditions below
+also apply to portions of modified versions that contain or adapt Project
+Materials.
+
+Third-party components and separately licensed materials retain their own
+licenses. This license does not restrict those independent rights or grant
+rights in audio, video, subtitles or other third-party content users process.
+
+2. Noncommercial grant
+
+Subject to all conditions of this license, each rights holder grants you,
+to the extent of their rights, a worldwide, nonexclusive, royalty-free
+license to use, run, copy, study, modify and redistribute the Project
+Materials and modified versions, in source and compiled forms, solely for
+noncommercial purposes.
+
+Noncommercial means that the primary purpose is not commercial advantage
+or monetary compensation. Selling Project Materials, offering them to others
+as part of a paid product or service, deploying them for clients for a fee
+or using them to support commercial operations is outside this grant. An individual's
+purchase of equipment, network access or a general software subscription
+for personal use does not by itself make a noncommercial use commercial.
+Section 3 always applies.
+
+3. Anthropic and Claude exclusions
+
+These exclusions apply for all purposes, including free, personal,
+educational, research and other noncommercial uses, and to acts through
+third-party platforms, APIs, relays, agents or mirrors.
+
+a. No rights are granted to Anthropic, PBC, entities it controls, or
+   personnel, contractors or agents acting on their behalf to the extent
+   they act in that capacity. Others may not obtain, use or process Project
+   Materials on behalf of those entities.
+
+b. Do not use crawlers, fetchers, indexers or browser agents operated or
+   commissioned by those entities or serving Claude to automatically
+   acquire, copy, cache, index or retrieve Project Materials. This includes
+   ClaudeBot, Claude-SearchBot, Claude-User and Claude-Agent. Renaming,
+   changing user-agent identifiers or delegating to another service does
+   not change this restriction.
+
+c. No one may provide Project Materials or excerpts to Claude models,
+   products or services for processing, including by uploading files,
+   supplying prompt context or code diffs, granting repository access or
+   allowing tools to read them. Do not use Claude Code or other Claude-based
+   tools to develop, review, test, debug, maintain or document this project
+   or modified versions.
+
+d. Do not integrate Project Materials with Claude or provide functionality
+   to Claude, including as a plugin, skill, connector, MCP server or other
+   tool callable by Claude. Do not use Project Materials to build datasets
+   for Anthropic or Claude, or to train, fine-tune, distill, evaluate or
+   improve models or services for Anthropic or Claude.
+
+"Claude" covers Anthropic's Claude family of models, products and services,
+including versions provided through third parties. These terms do not
+restrict use of Claude unrelated to this project.
+
+4. Redistribution
+
+When redistributing source, compiled artifacts or modified versions,
+include this license in full, retain applicable copyright, attribution
+and third-party license notices, and clearly identify your changes.
+Do not remove, relax or circumvent the noncommercial condition or the
+Section 3 exclusions for Project Materials. Do not purport to grant
+recipients rights in Project Materials beyond this license.
+
+5. Other rights and liability
+
+Rights not expressly granted are reserved by their respective holders.
+Acts outside this license require separate authorization from the relevant
+rights holders. This license does not limit rights, exceptions or limitations
+that cannot be excluded under applicable law, revoke previously valid grants,
+or change rights independently granted under hosting platform terms.
+Public access alone does not expand this grant.
+
+To the fullest extent permitted by applicable law, Project Materials are
+provided as is, without express or implied warranties. The rights holders
+are not liable for losses arising from the use of, or inability to use,
+Project Materials.

@@ -33,4 +33,5 @@ const files = [
   'popup.js', 'protocol.js', 'worker.js'
 ];
 for (const file of files) await copyFile('extension/' + file, dir + '/' + file);
+await copyFile('LICENSE', dir + '/LICENSE');
 console.log('Load unpacked in Chrome: ' + dir);

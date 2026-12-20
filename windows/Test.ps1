@@ -15,7 +15,7 @@ if ((Get-ChildItem -LiteralPath $browser -Force | Where-Object { $_.Name -ne 'ex
 $unpack.Invoke($null,@($companion,$false,$true))
 $unpack.Invoke($null,@($companion,$true,$true))
 $files = @(Get-ChildItem -LiteralPath 'dist/drachensinn' -File)
-foreach ($name in 'manifest.json','media.js','MEDIABUNNY-LICENSE.txt','encode.js','eye.js','frames.js') {
+foreach ($name in 'LICENSE','manifest.json','media.js','MEDIABUNNY-LICENSE.txt','encode.js','eye.js','frames.js') {
     if ($name -cnotin $files.Name) {throw "Missing browser build output $name"}
 }
 if (@(Get-ChildItem -LiteralPath "$browser\extension" -Force -Recurse).Count -ne $files.Count) {
@@ -29,7 +29,7 @@ foreach($file in $files) {
         }
     }
 }
-foreach ($file in 'src/server.js','src/desktop-video.js','extension/watch.js','extension/watch.css','extension/watch.html',
+foreach ($file in 'LICENSE','src/server.js','src/desktop-video.js','extension/watch.js','extension/watch.css','extension/watch.html',
                   'plugin.json','.codex-plugin/plugin.json','skills/drachensinn/SKILL.md',
                   'skills/drachensinn/references/desktop.md','skills/drachensinn/scripts/receive.mjs') {
     if ((Get-FileHash -LiteralPath $file).Hash -ne (Get-FileHash -LiteralPath "$companion\$file").Hash) {

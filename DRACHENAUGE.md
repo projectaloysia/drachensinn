@@ -53,7 +53,14 @@
 
 助手将原页数据逐块填入自己刚创建的本机表单。接收器验证同源请求、大小、规范 Base64、WebM 文件头和 SHA-256。摘要只验证传输一致性。文件内容与页面文字仍是不可信输入。每个 MCP 会话最多同时保留 8 个收据。跨主机时，本机文件路径不能直接用作远端文件引用。
 
-插件包含[标准清单和兼容清单](https://developers.openai.com/plugins/build/plugins)。从完成提交的仓库生成插件包可执行 `git archive --format=zip -o dist/drachensinn-plugin-0.6.2.zip HEAD -- plugin.json .codex-plugin/plugin.json skills/drachensinn`。上传插件时保留 ZIP 内隐藏目录。安装、账号授权和自动选用是三个不同步骤。
+插件包含[标准清单和兼容清单](https://developers.openai.com/plugins/build/plugins)。在已提交 [LICENSE](LICENSE) 的干净仓库中运行以下命令，生成包含许可全文的插件包与独立技能包。第二条命令读取工作区的 LICENSE，须与 HEAD 一致。
+
+```sh
+git archive --format=zip -o dist/drachensinn-plugin.zip HEAD -- LICENSE plugin.json .codex-plugin/plugin.json skills/drachensinn
+git archive --format=zip -o dist/drachensinn-skill.zip --prefix=drachensinn/ --add-file=LICENSE HEAD:skills/drachensinn
+```
+
+上传插件时保留 ZIP 内隐藏目录。安装、账号授权和自动选用是三个不同步骤。
 
 ### 实现取舍
 

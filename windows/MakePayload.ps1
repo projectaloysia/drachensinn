@@ -58,7 +58,7 @@ $generated = @('extension/media.js','extension/MEDIABUNNY-LICENSE.txt')
 $tracked = @(git -c core.quotepath=false ls-files)
 if ($LASTEXITCODE -ne 0) { throw 'Build from a Git checkout.' }
 $sources = @(
-    'package.json','package-lock.json','README.md','GUIDE.md','EXPERIMENT.md','DRACHENAUGE.md',
+    'LICENSE','package.json','package-lock.json','README.md','GUIDE.md','EXPERIMENT.md','DRACHENAUGE.md',
     'plugin.json','.codex-plugin/plugin.json','skills/drachensinn/SKILL.md',
     'skills/drachensinn/references/desktop.md','skills/drachensinn/scripts/receive.mjs',
     'src/bridge.js','src/desktop-video.js','src/native.js','src/pair.js','src/server.js','src/watch.js',
@@ -83,6 +83,12 @@ foreach ($relative in $sources) {
     [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($dest)) | Out-Null
     [IO.File]::Copy($source.FullName, $dest)
 }
+# Browser mode extracts only extension/. Keep its license identical to the standalone build.
+$license = Join-Path $stage 'LICENSE'
+if ((Get-FileHash -LiteralPath $license).Hash -ne (Get-FileHash -LiteralPath (Join-Path $root 'dist/drachensinn/LICENSE')).Hash) {
+    throw 'Stale browser license. Run npm run build.'
+}
+[IO.File]::Copy($license, (Join-Path $stage 'extension/LICENSE'))
 Push-Location -LiteralPath $stage
 try {
     if ((& $exe -p "process.version+' '+process.platform+' '+process.arch") -ne "$version win32 x64") {
