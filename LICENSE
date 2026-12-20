@@ -1,6 +1,6 @@
 Drachensinn 非商业源码许可（含 Anthropic 与 Claude 排除条款）
 Drachensinn Noncommercial Source License with Anthropic and Claude Exclusions
-第 1 版 / Version 1
+第 2 版 / Version 2
 
 版权所有 © 2026 Drachensinn 各权利人。各权利人保留其各自的权利。
 Copyright © 2026 the respective Drachensinn rights holders.
@@ -33,11 +33,49 @@ Copyright © 2026 the respective Drachensinn rights holders.
 下列排除适用于任何目的，包括免费、个人、教育、研究和其他非商业
 用途，也适用于通过第三方平台、API、中转服务、代理或镜像进行的行为。
 
-a. 本许可不向 Anthropic, PBC、其控制的实体，或代表上述主体行事的
-   人员、承包商和代理（在其代表上述主体行事的范围内）授予任何权利。
-   其他人不得代表上述主体取得、使用或处理项目材料。
+“Claude”涵盖 Anthropic 的 Claude 系列模型、产品与服务，包括经
+第三方提供的版本。本条不限制与本项目无关的 Claude 使用。
 
-b. 不得使用由上述主体运营、委托或供 Claude 使用的爬虫、抓取器、
+a. 受限主体及禁止代其实施的行为
+
+   在以下各项规定的范围内，所列实体和个人统称“受限主体”。本许可
+   不向受限主体授予任何权利。任何获准使用者或第三方均不得直接或
+   间接代受限主体取得、使用、访问、接收或处理项目材料。
+
+   (1) 核心实体与控制链
+
+   Anthropic, PBC，以及直接或间接控制 Anthropic, PBC、受其直接或
+   间接控制或与其处于共同控制之下的任何实体，均为受限主体。符合
+   上述条件的母公司、子公司、分公司、分支机构、关联公司和特殊
+   目的实体均在此列。
+
+   仅就本许可而言，“控制”包括但不限于直接或间接持有另一实体
+   超过 15% 的表决权、股权或其他权益，或通过董事会席位、协议
+   安排或实际经营决策权对另一实体形成重大影响。持有比例未超过
+   15% 的，仍可因其他控制事由符合本项。
+
+   (2) 参股、合资与专项协作方
+
+   符合以下任一条件的实体，仅在其与第 (1) 项所列主体开展 Claude
+   相关业务协作的范围内属于受限主体。
+
+   - 第 (1) 项所列主体直接或间接持有该实体的股权，持股比例足以
+     形成重大影响。
+   - 该实体与第 (1) 项所列主体设立合资企业。
+   - 该实体与第 (1) 项所列主体专门围绕 Claude 模型、数据、分销
+     或业务集成开展深度协作。
+
+   同时符合第 (1) 项的实体，仍按第 (1) 项处理。
+
+   (3) 关联个人
+
+   第 (1) 或 (2) 项所列实体的董事、监事、高级管理人员、正式员工、
+   实习生、顾问、外包人员、承包商和代理，在其行为可能使受限实体
+   直接或间接受益，或涉及项目材料流向受限实体时，就该行为属于
+   受限主体。判断时适用相关实体在第 (1) 或 (2) 项下的受限范围，
+   不论行为是否发生在工作时间内、是否使用私人设备。
+
+b. 不得使用由受限主体运营、委托或供 Claude 使用的爬虫、抓取器、
    索引器或浏览器代理自动获取、复制、缓存、索引或检索项目材料。
    这包括 ClaudeBot、Claude-SearchBot、Claude-User 和 Claude-Agent。
    更名、更换用户代理标识或由其他服务代为执行不改变本项限制。
@@ -52,8 +90,17 @@ d. 不得将项目材料接入 Claude 或为 Claude 提供功能，包括作为�
    材料为 Anthropic 或 Claude 构建数据集、训练、微调、蒸馏、评测
    或改进模型或服务。
 
-“Claude”涵盖 Anthropic 的 Claude 系列模型、产品与服务，包括经
-第三方提供的版本。以上条款不限制与本项目无关的 Claude 使用。
+e. 基础设施与通用云服务豁免
+
+   独立商业实体向 Anthropic, PBC 或其关联实体提供的服务仅限于通用
+   底层算力、云计算基础设施、网络传输、数据中心托管或非专属第三方
+   模型托管平台的，不因该服务关系本身成为受限主体。该关系本身也
+   不使通用云服务商与 Claude 无关的业务线或模型受到本条排除。
+
+   本豁免不排除因其他独立事由适用第 3 条 a 款，不扩大第 2 条的
+   非商业授权，也不豁免第 3 条 b 至 d 款的禁止行为。即使通过上述
+   基础设施或平台，任何人仍不得将项目材料提交给 Claude 模型、
+   产品或服务处理。
 
 4. 再分发
 
@@ -111,13 +158,59 @@ These exclusions apply for all purposes, including free, personal,
 educational, research and other noncommercial uses, and to acts through
 third-party platforms, APIs, relays, agents or mirrors.
 
-a. No rights are granted to Anthropic, PBC, entities it controls, or
-   personnel, contractors or agents acting on their behalf to the extent
-   they act in that capacity. Others may not obtain, use or process Project
-   Materials on behalf of those entities.
+"Claude" covers Anthropic's Claude family of models, products and services,
+including versions provided through third parties. This section does not
+restrict use of Claude unrelated to this project.
+
+a. Restricted parties and prohibited acts on their behalf
+
+   The entities and individuals listed below are "Restricted Parties"
+   within the respective scopes specified below. This license grants no
+   rights to Restricted Parties. No authorized user or third party may
+   directly or indirectly obtain, use, access, receive or process Project
+   Materials on behalf of a Restricted Party.
+
+   (1) Core entities and chain of control
+
+   Restricted Parties include Anthropic, PBC and any entity that directly
+   or indirectly controls, is controlled by or is under common control
+   with Anthropic, PBC. This includes any parent, subsidiary, branch,
+   division, affiliate or special purpose entity meeting those criteria.
+
+   For this license alone, "control" includes, without limitation, directly
+   or indirectly holding more than 15% of another entity's voting rights,
+   equity or other ownership interests, or exercising significant influence
+   over it through board seats, contractual arrangements or actual authority
+   over operating decisions. A holding of 15% or less does not preclude
+   control on other grounds.
+
+   (2) Equity interests, joint ventures and dedicated collaborations
+
+   An entity meeting any of the following conditions is a Restricted Party
+   only within the scope of its Claude-related business collaboration with
+   a party listed in paragraph (1).
+
+   - A party listed in paragraph (1) directly or indirectly holds an equity
+     stake in the entity sufficient to confer significant influence.
+   - The entity forms a joint venture with a party listed in paragraph (1).
+   - The entity collaborates extensively with a party listed in paragraph (1)
+     specifically on Claude models, data, distribution or business integration.
+
+   Entities that also meet paragraph (1) remain subject to paragraph (1).
+
+   (3) Associated individuals
+
+   Directors, supervisors, senior officers, regular employees, interns,
+   consultants, outsourced personnel, contractors and agents of entities
+   listed in paragraph (1) or (2) are Restricted Parties with respect to
+   conduct that may directly or indirectly benefit a restricted entity or
+   involves the transfer of Project Materials to a restricted entity.
+   Apply the scope of the restriction applicable to the relevant entity
+   under paragraph (1) or (2), regardless of working hours or the use of
+   personal devices.
 
 b. Do not use crawlers, fetchers, indexers or browser agents operated or
-   commissioned by those entities or serving Claude to automatically
+   commissioned by Restricted Parties or serving Claude to automatically
    acquire, copy, cache, index or retrieve Project Materials. This includes
    ClaudeBot, Claude-SearchBot, Claude-User and Claude-Agent. Renaming,
    changing user-agent identifiers or delegating to another service does
@@ -136,9 +229,21 @@ d. Do not integrate Project Materials with Claude or provide functionality
    for Anthropic or Claude, or to train, fine-tune, distill, evaluate or
    improve models or services for Anthropic or Claude.
 
-"Claude" covers Anthropic's Claude family of models, products and services,
-including versions provided through third parties. These terms do not
-restrict use of Claude unrelated to this project.
+e. Infrastructure and general-purpose cloud services exception
+
+   An independent commercial entity whose services to Anthropic, PBC or
+   its affiliates consist solely of general-purpose computing capacity,
+   cloud infrastructure, network transmission, data center hosting or a
+   nonexclusive platform for hosting third-party models does not become
+   a Restricted Party by virtue of that service relationship alone. That
+   relationship alone also does not exclude a cloud provider's business
+   lines or models unrelated to Claude.
+
+   This exception does not displace Section 3(a) where independent grounds
+   apply, expand the noncommercial grant in Section 2 or waive any of the
+   prohibitions in Sections 3(b) through 3(d). No one may submit Project
+   Materials to Claude models, products or services for processing, even
+   through such infrastructure or platforms.
 
 4. Redistribution
 
